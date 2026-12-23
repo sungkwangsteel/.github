@@ -1,4 +1,4 @@
-<img src="./assets/organization-banner.png" width="1280" height="352" alt="성광종합철강 로고와 H형강">
+<img src="./assets/organization-banner.png" width="1120" height="140" alt="성광종합철강">
 
 ## 철강 자재 안내
 

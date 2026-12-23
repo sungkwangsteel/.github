@@ -1,0 +1,49 @@
+name: Profile CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: 회사 프로필의 이미지와 대체 텍스트 확인
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlsplit
+
+          class ProfileImages(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.local_images = []
+
+              def handle_starttag(self, tag, attrs):
+                  if tag != "img":
+                      return
+                  image = dict(attrs)
+                  if not image.get("alt", "").strip() or not image.get("src"):
+                      raise SystemExit("Company profile images need a source and alt text.")
+                  url = urlsplit(image["src"])
+                  if not url.scheme and not url.netloc:
+                      self.local_images.append(url.path)
+
+          profile = Path("profile/README.md")
+          parser = ProfileImages()
+          parser.feed(profile.read_text(encoding="utf-8"))
+          if not parser.local_images:
+              raise SystemExit("The company profile needs a local logo.")
+          for source in parser.local_images:
+              if not (profile.parent / source).is_file():
+                  raise SystemExit(f"Missing profile image: {source}")
+          PY

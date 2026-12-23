@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://sungkwangsteel.com/"><img alt="공식 홈페이지 sungkwangsteel.com" src="https://img.shields.io/badge/WEBSITE-sungkwangsteel.com-94601b?style=for-the-badge&amp;labelColor=30333b"></a>
-  <img alt="전화 032-724-8022" title="032-724-8022" src="https://img.shields.io/badge/TEL-032--724--8022-176662?style=for-the-badge&amp;labelColor=30333b">
+  <a href="tel:+82327248022"><img alt="전화 032-724-8022" title="032-724-8022" src="https://img.shields.io/badge/TEL-032--724--8022-176662?style=for-the-badge&amp;labelColor=30333b"></a>
   <a href="mailto:sungkwangsteel@naver.com"><img alt="이메일 sungkwangsteel@naver.com" src="https://img.shields.io/badge/EMAIL-sungkwangsteel%40naver.com-325c76?style=for-the-badge&amp;labelColor=30333b"></a>
 </p>
 

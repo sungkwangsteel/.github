@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <a href="https://sungkwangsteel.com/"><img alt="공식 홈페이지 sungkwangsteel.com" src="https://img.shields.io/badge/WEBSITE-sungkwangsteel.com-475760?style=for-the-badge&amp;labelColor=45474f"></a>
-  <img alt="전화 032-724-8022" title="032-724-8022" src="https://img.shields.io/badge/TEL-032--724--8022-8c5d18?style=for-the-badge&amp;labelColor=45474f">
-  <a href="mailto:sungkwangsteel@naver.com"><img alt="이메일 sungkwangsteel@naver.com" src="https://img.shields.io/badge/EMAIL-sungkwangsteel%40naver.com-475760?style=for-the-badge&amp;labelColor=45474f"></a>
+  <a href="https://sungkwangsteel.com/"><img alt="공식 홈페이지 sungkwangsteel.com" src="https://img.shields.io/badge/WEBSITE-sungkwangsteel.com-94601b?style=for-the-badge&amp;labelColor=30333b"></a>
+  <img alt="전화 032-724-8022" title="032-724-8022" src="https://img.shields.io/badge/TEL-032--724--8022-176662?style=for-the-badge&amp;labelColor=30333b">
+  <a href="mailto:sungkwangsteel@naver.com"><img alt="이메일 sungkwangsteel@naver.com" src="https://img.shields.io/badge/EMAIL-sungkwangsteel%40naver.com-325c76?style=for-the-badge&amp;labelColor=30333b"></a>
 </p>
 
 ## 회사 소개

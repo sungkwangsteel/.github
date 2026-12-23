@@ -1,11 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-on-dark.png">
-  <img src="./assets/logo.png" width="264" alt="성광종합철강">
-</picture>
+<img src="./assets/organization-banner.png" width="1280" height="352" alt="성광종합철강 로고와 H형강">
 
-H형강·철근·강판·각관 등 철강 자재를 공급합니다.
+## 철강 자재 안내
 
-[공식 홈페이지](https://sungkwangsteel.com/) · [제품 카탈로그 PDF](https://sungkwangsteel.com/downloads/sungkwang-steel-catalog-2026-12.pdf)
+H형강·철근·강판·각관을 공급합니다. 카탈로그에서 제품 규격과 단위중량을 확인할 수 있습니다.
+
+**[공식 홈페이지](https://sungkwangsteel.com/)** · [제품 카탈로그 PDF](https://sungkwangsteel.com/downloads/sungkwang-steel-catalog-2026-12.pdf)
 
 ## 구매·견적 문의
 

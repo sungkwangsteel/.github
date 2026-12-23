@@ -1,4 +1,4 @@
-<img src="./assets/organization-banner.png" width="1120" height="140" alt="성광종합철강">
+<img src="./assets/organization-wordmark.png" width="1120" height="140" alt="성광종합철강">
 
 ## 철강 자재 안내
 

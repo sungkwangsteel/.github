@@ -2,7 +2,19 @@
   <img src="./assets/organization-wordmark-aligned.png" width="1120" height="140" alt="성광종합철강 공식 홈페이지">
 </a>
 
-[**sungkwangsteel.com**](https://sungkwangsteel.com/) · **032-724-8022** · [sungkwangsteel@naver.com](mailto:sungkwangsteel@naver.com)
+<div align="center">
+  <table align="center" aria-label="성광종합철강 연락처">
+    <tr>
+      <td align="center">
+        <a href="https://sungkwangsteel.com/"><strong>sungkwangsteel.com</strong></a>
+        &nbsp;·&nbsp;
+        <strong>032-724-8022</strong>
+        <br>
+        <a href="mailto:sungkwangsteel@naver.com">sungkwangsteel@naver.com</a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ## 회사 소개
 

@@ -1,0 +1,30 @@
+name: 버그 신고
+description: 사용 중 발견한 문제를 알려 주세요.
+labels: ["버그"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: 어디에서 무엇을 했나요?
+      placeholder: 휴대폰에서 제품 안내를 열고 제품 카탈로그를 눌렀어요.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 어떤 결과가 나왔나요?
+      placeholder: 다운로드를 눌러도 화면이 그대로예요.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 어떻게 동작해야 하나요?
+      placeholder: 다운로드 버튼을 누르면 PDF가 저장돼야 해요.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 참고 자료
+      description: 주소, 기기·브라우저, 캡처가 있으면 붙여 주세요. 고객 정보와 접속 정보는 가려 주세요.

@@ -1,0 +1,23 @@
+name: 개선 요청
+description: 바꾸거나 추가하고 싶은 점을 알려 주세요.
+labels: ["기능"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 지금 어떤 점이 불편한가요?
+      placeholder: 휴대폰에서 카탈로그 다운로드 버튼을 찾기 어려워요.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 어떻게 바뀌면 좋을까요?
+      placeholder: 카탈로그 페이지를 열면 다운로드 버튼이 바로 보이면 좋겠어요.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 참고 자료
+      description: 주소나 캡처가 있으면 붙여 주세요. 고객 정보와 접속 정보는 가려 주세요.
